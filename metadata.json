@@ -1,0 +1,5 @@
+{
+  "name": "Steps Tracker",
+  "description": "A modern web application to track your daily steps, view your progress, and see your weekly totals. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}

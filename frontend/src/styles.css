@@ -1,0 +1,5 @@
+/* You can add global styles to this file, and also import other style files */
+/* For this project, Tailwind CSS is included via CDN in index.html */
+body {
+    font-family: sans-serif;
+}
